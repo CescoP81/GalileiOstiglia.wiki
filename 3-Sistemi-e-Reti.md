@@ -1,3 +1,0 @@
-## Paragrafo 1
-
-## Paragrafo 2
