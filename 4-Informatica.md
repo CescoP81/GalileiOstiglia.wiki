@@ -2,7 +2,7 @@
 Questa unità tratta un veloce ripasso dei concetti chiave visti nel precedente anno, in particolare le strutture iterative e lo sviluppo per funzioni con relativo passaggio di parametri per valore o per riferimento (uso dei puntatori). In caso di necessità con questa unità si concludono eventuali argomenti lasciati in sospeso nel precedente anno scolastico.
 
 ## UD 2 - Stringhe
-Imparerai a gestire insiemi di caratteri formando così parole o intere frasi, vedrai come sia possiile ricercare e sostituire caratteri, ricercare doppie o individuare quali lettere sono maiuscole e quali minuscole. Durante questa unità didattica è importante tenere ben presente la tabella ASCII così da avere chiaro la posizione degli alfabeti maiuscolo e minuscolo ed eventuali caratteri come numeri e punteggiatura. Tutte le funzionalità che andrai a sviluppare saranno pensate come funzioni.
+Imparerai a gestire insiemi di caratteri formando così parole o intere frasi, vedrai come sia possibile ricercare e sostituire caratteri, ricercare doppie o individuare quali lettere sono maiuscole e quali minuscole. Durante questa unità didattica è importante tenere ben presente la tabella ASCII così da avere chiaro la posizione degli alfabeti maiuscolo e minuscolo ed eventuali caratteri come numeri e punteggiatura. Tutte le funzionalità che andrai a sviluppare saranno pensate come funzioni.
 
 ## UD 3 - Strutture singole ed innestate
 Vedrai il concetto di variabile strutturata potendo quindi creare variabili che al loro interno hanno ulteriori variabili di tipo diverso (int, float, char, *). Utilizzerai questo tipo di variabile per sviluppare piccoli programmi gestionali come la memorizzazione di una rubrica di contatti, l'elenco dei giochi della Playstation, etc...
