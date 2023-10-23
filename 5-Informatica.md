@@ -1,3 +1,4 @@
-## Paragrafo 1
+## UD 1 - Basi di PHP e mySQL
+In questa unità vedremo come creare una sempplice pagina PHP e proveremo le strutture di base selezione ed iterazioni che già conosci dal linguaggio C. Vedremo come si creano e gestiscono i vettori, impareremo quindi a creare in PHP una pagina che presenti un FORM HTML con sintassi Bootstrap. Successivamente vedrai l'ambiente PhpMyAdmin per la gestione di una semplice banca dati, imparerai a creare i file DDL.sql con la definizione delle tabelle e DML.sql con la popolazione iniziale delle tabelle. Realizzerari in mySQL le prime query di selezione su una singola tabella e vedrai le sezioni basilari per una query SELECT, FROM, WHERE, ORDER BY. Al termine di questa unità didattica imparerai a creare una pagina PHP che esegua sempplici query di INSERT e SELECT su una tabella, presentando i dati con un'interfaccia responsive BootStrap.
 
 ## Paragrafo 2
